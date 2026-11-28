@@ -9,6 +9,8 @@ import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.activity.EdgeToEdge;
 
+import android.content.Intent;
+
 public class MainActivity extends AppCompatActivity {
 
     @Override

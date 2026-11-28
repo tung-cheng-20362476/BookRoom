@@ -12,10 +12,10 @@
             android:id="@+id/textView_login"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:layout_marginEnd="24dp"
-            android:text="@string/welcomelogintext"
-            android:textSize="12dp"
+            android:layout_marginTop="24sp"
+            android:layout_marginEnd="24sp"
+            android:text="@string/textView_login"
+            android:textSize="12sp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
