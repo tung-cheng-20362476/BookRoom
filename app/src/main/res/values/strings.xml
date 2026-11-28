@@ -37,6 +37,7 @@
     <string name="textView_welcome_back">Welcome back,\n%1$s</string>
 
     <!-- homepage/nextbooking -->
+    <!-- reuse in My page -->
     <string name="textView_next_booking">Next booking</string>
     <string name="textView_next_booking_room">Room G</string>
     <string name="textView_booking_date">28 Nov 2026</string>
@@ -52,5 +53,8 @@
     <string name="btn_navbar_rooms">Rooms</string>
     <string name="btn_navbar_my">MY</string>
     <string name="btn_navbar_request">Request</string>
+    <string name="textView_my">My Bookings</string>
+    <string name="textView_all_bookings">All bookings</string>
+    <string name="textView_meeting_history">Meeting History</string>
 
 </resources>
