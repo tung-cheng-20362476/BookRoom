@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">BookRoom</string>
+    <string name="welcomelogintext">Welcome Shared Office Room Booking! Please login your account.</string>
 </resources>
