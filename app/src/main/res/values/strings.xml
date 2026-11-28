@@ -1,6 +1,36 @@
 <resources>
     <string name="app_name">BookRoom</string>
+
+    <!-- *welcome page* -->
     <string name="textView_Welcometext">Simply booking in one app.</string>
+    <!-- welcome page/button -->
     <string name="textView_Getstarted">Get started</string>
-    <string name="textView_login">Welcome Shared Office Room Booking! Please login your account.</string>
+
+    <!-- *login page* -->
+    <string name="textView_login">Log In</string>
+    <string name="textView_smalllogintext">Welcome Shared Office Room Booking! Please login your account.</string>
+
+    <!-- login page/usertype -->
+    <string name="textView_label_usertype">Manager? Employee?</string>
+    <string name="textView_et_usertype">Manager? Employee?</string>
+    <string-array name="array_user_types">
+        <item>Choose your User Type</item>
+        <item>Employee</item>
+        <!-- TURN THIS COMMENT INTO REAL ITEM IN ASSESSMENT 2
+        <item>Manager</item>
+        -->
+    </string-array>
+    <string name="textView_Login">Login</string>
+    <!-- login page/username -->
+    <string name="textView_label_username">Username or Email Address</string>
+    <string name="textView_et_username">Enter your username or email</string>
+    <!-- login page/password -->
+    <string name="textView_label_password">Password</string>
+    <string name="textView_et_password">Enter your password</string>
+    <string name="textView_back">turnback</string>
+
+    <!-- *homepage* -->
+    <string name="textView_welcome_back">Welcome back %1$s</string>
+
+
 </resources>
