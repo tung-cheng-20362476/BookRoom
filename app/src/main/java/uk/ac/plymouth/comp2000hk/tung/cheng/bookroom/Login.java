@@ -32,7 +32,7 @@ public class Login extends AppCompatActivity {
             return insets;
         });
 
-        //button action-back to Welcome page from login page
+        //button action-back to Welcome from login page
         findViewById(R.id.tap_back_we).setOnClickListener(v -> finish());
 
         //spinner action-choose user type (Manager/Employee) in login page

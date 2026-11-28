@@ -20,7 +20,7 @@
         <item>Manager</item>
         -->
     </string-array>
-    <string name="textView_Login">Login</string>
+    <string name="btn_Login">Login</string>
     <!-- login page/username -->
     <string name="textView_label_username">Username or Email Address</string>
     <string name="textView_et_username">Enter your username or email</string>
@@ -30,7 +30,27 @@
     <string name="textView_back">turnback</string>
 
     <!-- *homepage* -->
-    <string name="textView_welcome_back">Welcome back %1$s</string>
+    <string name="textView_home">Home</string>
+    <string name="home_usericon_name">EY</string>
+    <string name="usertype_name">Employee Y</string>
+    <string name="textView_usertype_today">%1$s   %2$s</string>
+    <string name="textView_welcome_back">Welcome back,\n%1$s</string>
 
+    <!-- homepage/nextbooking -->
+    <string name="textView_next_booking">Next booking</string>
+    <string name="textView_next_booking_room">Room G</string>
+    <string name="textView_booking_date">28 Nov 2026</string>
+    <string name="textView_booking_time">10:30–11:00 AM</string>
+    <string name="textView_status_inprogress">In progress</string>
+
+    <!-- homepage/book room button -->
+    <string name="btn_available_rooms">Available rooms</string>
+    <string name="home_textView_bookroom_hint">Choose a room, pick a time and send your booking request.</string>
+
+    <!--  *navigation bar*  -->
+    <string name="btn_navbar_home">Home</string>
+    <string name="btn_navbar_rooms">Rooms</string>
+    <string name="btn_navbar_my">MY</string>
+    <string name="btn_navbar_request">Request</string>
 
 </resources>

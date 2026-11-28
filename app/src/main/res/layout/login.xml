@@ -173,7 +173,7 @@
             android:layout_marginEnd="24dp"
             android:backgroundTint="@color/bigmainbutton"
             android:scaleType="fitCenter"
-            android:text="@string/textView_Login"
+            android:text="@string/btn_Login"
             android:textAllCaps="false"
             android:textColor="@color/white"
             app:cornerRadius="16dp"
