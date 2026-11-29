@@ -61,6 +61,73 @@
     <string name="textView_request">Request</string>
     <string name="textView_view_my_bookings">View my bookings</string>
 
+    <!-- *rooms page* -->
+    <string name="textView_rooms">Rooms</string>
+    <string name="textView_available_rooms">Available rooms</string>
+    <string name="textView_choose_room">Choose a room</string>
+    <string name="rooms_textView_hint">Select a room to view its available time slots.</string>
+    <string name="textView_choose_date">Choose a date</string>
+    <string name="textView_choose_time">Choose a time</string>
+    <string name="textView_date">Date</string>
+    <string name="textView_time_slots">Time slots</string>
+    <string name="btn_submit_request">Submit request</string>
+    <string name="dialog_confirm_title">Confirm booking</string>
+    <string name="dialog_confirm_msg">Submit this booking request?</string>
+    <string name="dialog_confirm">Confirm</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <string-array name="array_rooms">
+        <item>Select</item>
+        <item>Room A - 4-8 people</item>
+        <item>Room D - 4-8 people</item>
+        <item>Room E - 1-2 people</item>
+        <item>Room G - 1-2 people</item>
+    </string-array>
+
+    <string-array name="array_start_times">
+        <item>9:00</item>
+        <item>9:30</item>
+        <item>10:00</item>
+        <item>10:30</item>
+        <item>11:00</item>
+        <item>11:30</item>
+        <item>12:00</item>
+        <item>12:30</item>
+        <item>13:00</item>
+        <item>13:30</item>
+        <item>14:00</item>
+        <item>14:30</item>
+        <item>15:00</item>
+        <item>15:30</item>
+        <item>16:00</item>
+        <item>16:30</item>
+        <item>17:00</item>
+        <item>17:30</item>
+    </string-array>
+
+    <string-array name="array_end_times">
+        <item>9:30</item>
+        <item>10:00</item>
+        <item>10:30</item>
+        <item>11:00</item>
+        <item>11:30</item>
+        <item>12:00</item>
+        <item>12:30</item>
+        <item>13:00</item>
+        <item>13:30</item>
+        <item>14:00</item>
+        <item>14:30</item>
+        <item>15:00</item>
+        <item>15:30</item>
+        <item>16:00</item>
+        <item>16:30</item>
+        <item>17:00</item>
+        <item>17:30</item>
+        <item>18:00</item>
+    </string-array>
+
+
+
     <!--  *navigation bar*  -->
     <string name="btn_navbar_home">Home</string>
     <string name="btn_navbar_rooms">Rooms</string>

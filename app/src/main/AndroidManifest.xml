@@ -52,6 +52,16 @@
             android:name=".Rooms"
             android:exported="false" />
 
+        <!-- rooms date page -->
+        <activity
+            android:name=".RoomDate"
+            android:exported="false" />
+
+        <!-- rooms time page -->
+        <activity
+            android:name=".RoomTime"
+            android:exported="false" />
+
     </application>
 
 
