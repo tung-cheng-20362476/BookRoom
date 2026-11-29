@@ -48,13 +48,23 @@
     <string name="btn_available_rooms">Available rooms</string>
     <string name="home_textView_bookroom_hint">Choose a room, pick a time and send your booking request.</string>
 
+    <!-- *my page* -->
+    <string name="textView_my">My Bookings</string>
+    <string name="textView_all_bookings">All bookings</string>
+    <string name="textView_meeting_history">Meeting History</string>
+
+    <!-- *request page* -->
+    <string name="btn_cancel_request">Cancel request</string>
+    <string name="textView_status_label">Status: In progress</string>
+    <string name="textView_request_submitted">Request Submitted</string>
+    <string name="request_textView_hint">Your booking request is awaiting manager approval.</string>
+    <string name="textView_request">Request</string>
+    <string name="textView_view_my_bookings">View my bookings</string>
+
     <!--  *navigation bar*  -->
     <string name="btn_navbar_home">Home</string>
     <string name="btn_navbar_rooms">Rooms</string>
     <string name="btn_navbar_my">MY</string>
     <string name="btn_navbar_request">Request</string>
-    <string name="textView_my">My Bookings</string>
-    <string name="textView_all_bookings">All bookings</string>
-    <string name="textView_meeting_history">Meeting History</string>
 
 </resources>
